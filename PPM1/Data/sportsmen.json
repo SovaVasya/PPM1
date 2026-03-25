@@ -1,0 +1,573 @@
+[
+  {
+    "Id": 1,
+    "FullName": "Иванов Иван Иванович",
+    "Birthday": 1985,
+    "Team": "Динамо",
+    "Rank": "МС",
+    "Age": 41,
+    "SportsCount": 4,
+    "Results": [
+      {
+        "CompetitionName": "Открытый чемпионат",
+        "CompetitionDate": "15.03.2000",
+        "SportName": "Шахматы",
+        "Performance": "8.5",
+        "Place": 1
+      },
+      {
+        "CompetitionName": "Чемпионат области",
+        "CompetitionDate": "10.07.2000",
+        "SportName": "Шахматы",
+        "Performance": "9.0",
+        "Place": 1
+      },
+      {
+        "CompetitionName": "Кубок мира",
+        "CompetitionDate": "20.11.2000",
+        "SportName": "Шахматы",
+        "Performance": "8.0",
+        "Place": 2
+      },
+      {
+        "CompetitionName": "Мемориал Таля",
+        "CompetitionDate": "05.09.2000",
+        "SportName": "Шахматы",
+        "Performance": "8.5",
+        "Place": 2
+      },
+      {
+        "CompetitionName": "Летний кубок",
+        "CompetitionDate": "15.06.2000",
+        "SportName": "Бег (100м)",
+        "Performance": "9.58",
+        "Place": 2
+      },
+      {
+        "CompetitionName": "Чемпионат России",
+        "CompetitionDate": "20.08.2000",
+        "SportName": "Бег (100м)",
+        "Performance": "9.55",
+        "Place": 2
+      },
+      {
+        "CompetitionName": "Мемориал братьев Знаменских",
+        "CompetitionDate": "05.07.2000",
+        "SportName": "Бег (100м)",
+        "Performance": "9.56",
+        "Place": 2
+      },
+      {
+        "CompetitionName": "Зимний кубок",
+        "CompetitionDate": "20.02.2000",
+        "SportName": "Прыжки в длину",
+        "Performance": "8.76",
+        "Place": 3
+      },
+      {
+        "CompetitionName": "Мемориал Лукашевича",
+        "CompetitionDate": "25.03.2000",
+        "SportName": "Прыжки в длину",
+        "Performance": "8.80",
+        "Place": 3
+      },
+      {
+        "CompetitionName": "Московский марафон",
+        "CompetitionDate": "10.09.2000",
+        "SportName": "Марафон",
+        "Performance": "2:18:45",
+        "Place": 2
+      }
+    ]
+  },
+  {
+    "Id": 2,
+    "FullName": "Караваев Петр Сергеевич",
+    "Birthday": 1990,
+    "Team": "Спартак",
+    "Rank": "КМС",
+    "Age": 36,
+    "SportsCount": 5,
+    "Results": [
+      {
+        "CompetitionName": "Открытый чемпионат",
+        "CompetitionDate": "15.03.2000",
+        "SportName": "Шахматы",
+        "Performance": "7.5",
+        "Place": 2
+      },
+      {
+        "CompetitionName": "Чемпионат области",
+        "CompetitionDate": "10.07.2000",
+        "SportName": "Шахматы",
+        "Performance": "8.0",
+        "Place": 2
+      },
+      {
+        "CompetitionName": "Кубок мира",
+        "CompetitionDate": "20.11.2000",
+        "SportName": "Шахматы",
+        "Performance": "8.5",
+        "Place": 1
+      },
+      {
+        "CompetitionName": "Мемориал Таля",
+        "CompetitionDate": "05.09.2000",
+        "SportName": "Шахматы",
+        "Performance": "9.0",
+        "Place": 1
+      },
+      {
+        "CompetitionName": "Летний кубок",
+        "CompetitionDate": "15.06.2000",
+        "SportName": "Бег (100м)",
+        "Performance": "9.52",
+        "Place": 1
+      },
+      {
+        "CompetitionName": "Чемпионат России",
+        "CompetitionDate": "20.08.2000",
+        "SportName": "Бег (100м)",
+        "Performance": "9.50",
+        "Place": 1
+      },
+      {
+        "CompetitionName": "Мемориал братьев Знаменских",
+        "CompetitionDate": "05.07.2000",
+        "SportName": "Бег (100м)",
+        "Performance": "9.48",
+        "Place": 1
+      },
+      {
+        "CompetitionName": "Кубок России",
+        "CompetitionDate": "10.04.2000",
+        "SportName": "Плавание (100м в/с)",
+        "Performance": "46.85",
+        "Place": 1
+      },
+      {
+        "CompetitionName": "Чемпионат Европы",
+        "CompetitionDate": "15.05.2000",
+        "SportName": "Плавание (100м в/с)",
+        "Performance": "46.80",
+        "Place": 1
+      },
+      {
+        "CompetitionName": "Зимний кубок",
+        "CompetitionDate": "20.02.2000",
+        "SportName": "Прыжки в длину",
+        "Performance": "8.92",
+        "Place": 1
+      },
+      {
+        "CompetitionName": "Мемориал Лукашевича",
+        "CompetitionDate": "25.03.2000",
+        "SportName": "Прыжки в длину",
+        "Performance": "8.95",
+        "Place": 1
+      },
+      {
+        "CompetitionName": "Московский марафон",
+        "CompetitionDate": "10.09.2000",
+        "SportName": "Марафон",
+        "Performance": "2:15:30",
+        "Place": 1
+      }
+    ]
+  },
+  {
+    "Id": 3,
+    "FullName": "Сидоров Алексей Владимирович",
+    "Birthday": 1988,
+    "Team": "Локомотив",
+    "Rank": "МС",
+    "Age": 38,
+    "SportsCount": 4,
+    "Results": [
+      {
+        "CompetitionName": "Открытый чемпионат",
+        "CompetitionDate": "15.03.2000",
+        "SportName": "Шахматы",
+        "Performance": "6.5",
+        "Place": 3
+      },
+      {
+        "CompetitionName": "Чемпионат области",
+        "CompetitionDate": "10.07.2000",
+        "SportName": "Шахматы",
+        "Performance": "7.0",
+        "Place": 3
+      },
+      {
+        "CompetitionName": "Кубок мира",
+        "CompetitionDate": "20.11.2000",
+        "SportName": "Шахматы",
+        "Performance": "7.0",
+        "Place": 3
+      },
+      {
+        "CompetitionName": "Мемориал Таля",
+        "CompetitionDate": "05.09.2000",
+        "SportName": "Шахматы",
+        "Performance": "7.5",
+        "Place": 3
+      },
+      {
+        "CompetitionName": "Летний кубок",
+        "CompetitionDate": "15.06.2000",
+        "SportName": "Бег (100м)",
+        "Performance": "9.65",
+        "Place": 3
+      },
+      {
+        "CompetitionName": "Чемпионат России",
+        "CompetitionDate": "20.08.2000",
+        "SportName": "Бег (100м)",
+        "Performance": "9.62",
+        "Place": 3
+      },
+      {
+        "CompetitionName": "Мемориал братьев Знаменских",
+        "CompetitionDate": "05.07.2000",
+        "SportName": "Бег (100м)",
+        "Performance": "9.63",
+        "Place": 3
+      },
+      {
+        "CompetitionName": "Кубок России",
+        "CompetitionDate": "10.04.2000",
+        "SportName": "Плавание (100м в/с)",
+        "Performance": "47.35",
+        "Place": 3
+      },
+      {
+        "CompetitionName": "Чемпионат Европы",
+        "CompetitionDate": "15.05.2000",
+        "SportName": "Плавание (100м в/с)",
+        "Performance": "47.20",
+        "Place": 3
+      },
+      {
+        "CompetitionName": "Московский марафон",
+        "CompetitionDate": "10.09.2000",
+        "SportName": "Марафон",
+        "Performance": "2:20:10",
+        "Place": 3
+      }
+    ]
+  },
+  {
+    "Id": 4,
+    "FullName": "Петрова Анна Сергеевна",
+    "Birthday": 1995,
+    "Team": "Динамо",
+    "Rank": "1 разряд",
+    "Age": 31,
+    "SportsCount": 1,
+    "Results": [
+      {
+        "CompetitionName": "Летний кубок",
+        "CompetitionDate": "15.06.2000",
+        "SportName": "Бег (100м)",
+        "Performance": "9.72",
+        "Place": 5
+      }
+    ]
+  },
+  {
+    "Id": 5,
+    "FullName": "Козлов Дмитрий Николаевич",
+    "Birthday": 1982,
+    "Team": "ЦСКА",
+    "Rank": "МСМК",
+    "Age": 44,
+    "SportsCount": 3,
+    "Results": [
+      {
+        "CompetitionName": "Открытый чемпионат",
+        "CompetitionDate": "15.03.2000",
+        "SportName": "Шахматы",
+        "Performance": "6.0",
+        "Place": 4
+      },
+      {
+        "CompetitionName": "Кубок мира",
+        "CompetitionDate": "20.11.2000",
+        "SportName": "Шахматы",
+        "Performance": "6.5",
+        "Place": 4
+      },
+      {
+        "CompetitionName": "Кубок России",
+        "CompetitionDate": "10.04.2000",
+        "SportName": "Плавание (100м в/с)",
+        "Performance": "47.10",
+        "Place": 2
+      },
+      {
+        "CompetitionName": "Чемпионат Европы",
+        "CompetitionDate": "15.05.2000",
+        "SportName": "Плавание (100м в/с)",
+        "Performance": "46.95",
+        "Place": 2
+      },
+      {
+        "CompetitionName": "Московский марафон",
+        "CompetitionDate": "10.09.2000",
+        "SportName": "Марафон",
+        "Performance": "2:22:35",
+        "Place": 4
+      }
+    ]
+  },
+  {
+    "Id": 6,
+    "FullName": "Смирнова Екатерина Андреевна",
+    "Birthday": 1992,
+    "Team": "Спартак",
+    "Rank": "МС",
+    "Age": 34,
+    "SportsCount": 4,
+    "Results": [
+      {
+        "CompetitionName": "Открытый чемпионат",
+        "CompetitionDate": "15.03.2000",
+        "SportName": "Шахматы",
+        "Performance": "5.5",
+        "Place": 5
+      },
+      {
+        "CompetitionName": "Чемпионат области",
+        "CompetitionDate": "10.07.2000",
+        "SportName": "Шахматы",
+        "Performance": "6.5",
+        "Place": 4
+      },
+      {
+        "CompetitionName": "Мемориал Таля",
+        "CompetitionDate": "05.09.2000",
+        "SportName": "Шахматы",
+        "Performance": "7.0",
+        "Place": 4
+      },
+      {
+        "CompetitionName": "Летний кубок",
+        "CompetitionDate": "15.06.2000",
+        "SportName": "Бег (100м)",
+        "Performance": "9.70",
+        "Place": 4
+      },
+      {
+        "CompetitionName": "Чемпионат России",
+        "CompetitionDate": "20.08.2000",
+        "SportName": "Бег (100м)",
+        "Performance": "9.68",
+        "Place": 4
+      },
+      {
+        "CompetitionName": "Мемориал братьев Знаменских",
+        "CompetitionDate": "05.07.2000",
+        "SportName": "Бег (100м)",
+        "Performance": "9.69",
+        "Place": 4
+      },
+      {
+        "CompetitionName": "Зимний кубок",
+        "CompetitionDate": "20.02.2000",
+        "SportName": "Прыжки в длину",
+        "Performance": "8.85",
+        "Place": 2
+      },
+      {
+        "CompetitionName": "Мемориал Лукашевича",
+        "CompetitionDate": "25.03.2000",
+        "SportName": "Прыжки в длину",
+        "Performance": "8.88",
+        "Place": 2
+      },
+      {
+        "CompetitionName": "Московский марафон",
+        "CompetitionDate": "10.09.2000",
+        "SportName": "Марафон",
+        "Performance": "2:25:20",
+        "Place": 5
+      }
+    ]
+  },
+  {
+    "Id": 7,
+    "FullName": "Волков Артем Игоревич",
+    "Birthday": 1993,
+    "Team": "Торпедо",
+    "Rank": "КМС",
+    "Age": 33,
+    "SportsCount": 1,
+    "Results": [
+      {
+        "CompetitionName": "Кубок России",
+        "CompetitionDate": "10.04.2000",
+        "SportName": "Плавание (100м в/с)",
+        "Performance": "47.52",
+        "Place": 4
+      },
+      {
+        "CompetitionName": "Чемпионат Европы",
+        "CompetitionDate": "15.05.2000",
+        "SportName": "Плавание (100м в/с)",
+        "Performance": "47.45",
+        "Place": 4
+      }
+    ]
+  },
+  {
+    "Id": 8,
+    "FullName": "Морозова Ольга Викторовна",
+    "Birthday": 1987,
+    "Team": "Локомотив",
+    "Rank": "МС",
+    "Age": 39,
+    "SportsCount": 2,
+    "Results": [
+      {
+        "CompetitionName": "Кубок мира",
+        "CompetitionDate": "20.11.2000",
+        "SportName": "Шахматы",
+        "Performance": "6.0",
+        "Place": 5
+      },
+      {
+        "CompetitionName": "Зимний кубок",
+        "CompetitionDate": "20.02.2000",
+        "SportName": "Прыжки в длину",
+        "Performance": "8.68",
+        "Place": 4
+      },
+      {
+        "CompetitionName": "Мемориал Лукашевича",
+        "CompetitionDate": "25.03.2000",
+        "SportName": "Прыжки в длину",
+        "Performance": "8.72",
+        "Place": 4
+      },
+      {
+        "CompetitionName": "Мемориал Таля",
+        "CompetitionDate": "05.09.2000",
+        "SportName": "Шахматы",
+        "Performance": "9",
+        "Place": 3
+      }
+    ]
+  },
+  {
+    "Id": 9,
+    "FullName": "Новиков Павел Александрович",
+    "Birthday": 1991,
+    "Team": "Динамо",
+    "Rank": "1 разряд",
+    "Age": 35,
+    "SportsCount": 1,
+    "Results": [
+      {
+        "CompetitionName": "Чемпионат области",
+        "CompetitionDate": "10.07.2000",
+        "SportName": "Шахматы",
+        "Performance": "6.0",
+        "Place": 5
+      }
+    ]
+  },
+  {
+    "Id": 10,
+    "FullName": "Кузнецова Татьяна Дмитриевна",
+    "Birthday": 1994,
+    "Team": "Спартак",
+    "Rank": "КМС",
+    "Age": 32,
+    "SportsCount": 1,
+    "Results": [
+      {
+        "CompetitionName": "Чемпионат России",
+        "CompetitionDate": "20.08.2000",
+        "SportName": "Бег (100м)",
+        "Performance": "9.71",
+        "Place": 5
+      }
+    ]
+  },
+  {
+    "Id": 11,
+    "FullName": "Соколов Андрей Петрович",
+    "Birthday": 1984,
+    "Team": "ЦСКА",
+    "Rank": "МС",
+    "Age": 42,
+    "SportsCount": 1,
+    "Results": [
+      {
+        "CompetitionName": "Кубок России",
+        "CompetitionDate": "10.04.2000",
+        "SportName": "Плавание (100м в/с)",
+        "Performance": "47.78",
+        "Place": 5
+      }
+    ]
+  },
+  {
+    "Id": 12,
+    "FullName": "Васильева Ирина Сергеевна",
+    "Birthday": 1989,
+    "Team": "Торпедо",
+    "Rank": "МС",
+    "Age": 37,
+    "SportsCount": 1,
+    "Results": [
+      {
+        "CompetitionName": "Зимний кубок",
+        "CompetitionDate": "20.02.2000",
+        "SportName": "Прыжки в длину",
+        "Performance": "8.62",
+        "Place": 5
+      }
+    ]
+  },
+  {
+    "Id": 13,
+    "FullName": "Михайлов Евгений Владимирович",
+    "Birthday": 1996,
+    "Team": "Локомотив",
+    "Rank": "2 разряд",
+    "Age": 30,
+    "SportsCount": 0,
+    "Results": []
+  },
+  {
+    "Id": 14,
+    "FullName": "Федорова Наталья Алексеевна",
+    "Birthday": 1993,
+    "Team": "Динамо",
+    "Rank": "1 разряд",
+    "Age": 33,
+    "SportsCount": 0,
+    "Results": []
+  },
+  {
+    "Id": 15,
+    "FullName": "Алексеев Денис Викторович",
+    "Birthday": 1986,
+    "Team": "Спартак",
+    "Rank": "МСМК",
+    "Age": 40,
+    "SportsCount": 0,
+    "Results": []
+  },
+  {
+    "Id": 18,
+    "FullName": "fff",
+    "Birthday": 1999,
+    "Team": "ffff",
+    "Rank": "ffff",
+    "Age": 27,
+    "SportsCount": 0,
+    "Results": []
+  }
+]

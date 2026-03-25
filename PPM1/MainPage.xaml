@@ -1,0 +1,142 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:viewmodels="clr-namespace:PPM1.ViewModels"
+             x:Class="PPM1.MainPage"
+             Title="🏆 Спортсмены"
+             BackgroundColor="#E3F2FD">
+
+    <ContentPage.BindingContext>
+        <viewmodels:MainViewModel />
+    </ContentPage.BindingContext>
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок -->
+        <Frame Grid.Row="0" BackgroundColor="#1976D2"  
+               Padding="20" Margin="0,0,0,10">
+            <StackLayout>
+                <Label Text="🏆 СПОРТИВНАЯ АНАЛИТИКА" 
+                       FontSize="24" FontAttributes="Bold" 
+                       TextColor="White" HorizontalOptions="Center"/>
+                <Label Text="Данные из JSON файла" 
+                       FontSize="12" 
+                       TextColor="#BBDEFB" HorizontalOptions="Center"/>
+            </StackLayout>
+        </Frame>
+
+        <!-- Поиск -->
+        <Frame Grid.Row="1" BackgroundColor="White" CornerRadius="25" 
+               Padding="10" Margin="15" IsClippedToBounds="True">
+            <Grid ColumnDefinitions="*, Auto">
+                <Entry x:Name="SearchEntry" 
+                       Placeholder="🔍 Поиск по ФИО, команде или разряду..."
+                       Text="{Binding SearchText, Mode=TwoWay}"
+                       TextColor="#1976D2"
+                       BackgroundColor="White"
+                       ClearButtonVisibility="WhileEditing"/>
+                <Button Grid.Column="1" Text="❌" 
+                        Command="{Binding RefreshCommand}"
+                        BackgroundColor="Transparent"
+                        TextColor="#1976D2"
+                        WidthRequest="40"/>
+            </Grid>
+        </Frame>
+
+        <!-- Список спортсменов -->
+        <CollectionView Grid.Row="2" 
+                        ItemsSource="{Binding Sportsmen}"
+                        SelectionMode="Single"
+                        SelectionChangedCommand="{Binding SelectSportsmanCommand}"
+                        IsVisible="{Binding HasData}">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame BackgroundColor="White" 
+                           CornerRadius="15" 
+                           Padding="15" 
+                           Margin="10,5"
+                           HasShadow="True">
+                        <Grid ColumnDefinitions="*, Auto">
+                            <StackLayout>
+                                <Label Text="{Binding FullName}" 
+                                       FontSize="16" 
+                                       FontAttributes="Bold"
+                                       TextColor="#1976D2"/>
+                                <HorizontalStackLayout Spacing="10" Margin="0,5,0,0">
+                                    <Label Text="{Binding Team, StringFormat='🏢 {0}'}" 
+                                           FontSize="12" 
+                                           TextColor="#1565C0"/>
+                                    <Label Text="{Binding Rank, StringFormat='⭐ {0}'}" 
+                                           FontSize="12" 
+                                           TextColor="#0D47A1"/>
+                                </HorizontalStackLayout>
+                                <HorizontalStackLayout Spacing="10">
+                                    <Label Text="{Binding Birthday, StringFormat='📅 Год: {0}'}" 
+                                           FontSize="11" 
+                                           TextColor="#5C718F"/>
+                                    <Label Text="{Binding Age, StringFormat='🎂 Возраст: {0}'}" 
+                                           FontSize="11" 
+                                           TextColor="#5C718F"/>
+                                    <Label Text="{Binding SportsCount, StringFormat='🏅 Видов: {0}'}" 
+                                           FontSize="11" 
+                                           TextColor="#2196F3"/>
+                                </HorizontalStackLayout>
+                            </StackLayout>
+                            <Image Source="chevron_right.png" 
+                                   Grid.Column="1"
+                                   HeightRequest="20"
+                                   HorizontalOptions="Center"
+                                   VerticalOptions="Center"/>
+                        </Grid>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <!-- Сообщение об отсутствии данных -->
+        <Frame Grid.Row="2" BackgroundColor="White" CornerRadius="20" 
+               Padding="30" Margin="30"
+               IsVisible="{Binding NoData}">
+            <StackLayout>
+                <Label Text="📂" FontSize="48" HorizontalOptions="Center"/>
+                <Label Text="Нет данных" 
+                       FontSize="18" 
+                       FontAttributes="Bold"
+                       HorizontalOptions="Center"/>
+                <Label Text="Экспортируйте JSON из десктопного приложения" 
+                       FontSize="12"
+                       HorizontalOptions="Center"
+                       Margin="0,10,0,0"/>
+                <Button Text="🔄 ОБНОВИТЬ" 
+                        Command="{Binding RefreshCommand}"
+                        BackgroundColor="#2196F3"
+                        TextColor="White"
+                        CornerRadius="15"
+                        Margin="0,20,0,0"/>
+            </StackLayout>
+        </Frame>
+
+        <!-- Индикатор загрузки -->
+        <ActivityIndicator Grid.Row="2" 
+                           IsRunning="{Binding IsLoading}"
+                           IsVisible="{Binding IsLoading}"
+                           Color="#1976D2"
+                           HorizontalOptions="Center"
+                           VerticalOptions="Center"/>
+
+        <!-- Нижняя панель -->
+        <Frame Grid.Row="3" BackgroundColor="#1976D2" 
+               Padding="10" Margin="0,5,0,0">
+            <Label Text="© 2026 Спортивная аналитика | Вариант 11" 
+                   FontSize="10" 
+                   TextColor="#BBDEFB"
+                   HorizontalOptions="Center"/>
+        </Frame>
+    </Grid>
+</ContentPage>
